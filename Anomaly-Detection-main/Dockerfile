@@ -2,10 +2,10 @@
 FROM python:3.11-slim
 
 # Set working directory
-WORKDIR /app
+WORKDIR /app1
 
 # Copy requirements first (for caching)
-COPY requirements.txt .
+COPY requirement.txt .
 
 # Install dependencies
 RUN pip install --no-cache-dir -r requirements.txt
